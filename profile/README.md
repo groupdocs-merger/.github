@@ -17,7 +17,7 @@
 
 ## Latest Merger News & Updates
 * **NEW:** Released [GroupDocs.Merger for Python via .NET 26.12](https://releases.groupdocs.com/merger/python-net/release-notes/) on [PyPI](https://pypi.org/project/groupdocs-merger-net/), on the 26.11 engine and .NET 10: a `groupdocs-merger` command that merges, splits, extracts and removes pages, spreadsheet rows joined into one worksheet, control over the external resources a document loads, and previews and split parts in memory. Presentations no longer need `libgdiplus` on Linux and macOS.
-* Released [GroupDocs.Merger.Mcp 26.9](https://www.nuget.org/packages/GroupDocs.Merger.Mcp), an MCP server that lets AI agents (Claude, Cursor, GitHub Copilot) merge and split documents **locally**: files never leave your machine. [Get started](https://docs.groupdocs.com/merger/mcp/).
+* Released [GroupDocs.Merger.Mcp 26.9](https://www.nuget.org/packages/GroupDocs.Merger.Mcp), an MCP server that lets AI agents (Claude, Cursor, GitHub Copilot) merge and split documents **locally**: files never leave your machine. [Get started](https://products.groupdocs.com/merger/mcp/).
 * Published [GroupDocs.Merger 26.11](https://www.nuget.org/packages/GroupDocs.Merger/) for .NET on NuGet: a .NET Framework 4.8 build, and Word page operations that follow the real page layout when a table spans several pages.
 * Published GroupDocs.Merger [26.4 for Java](https://releases.groupdocs.com/java/repo/com/groupdocs/groupdocs-merger/26.4/), whose merged PDFs no longer double in size, and [24.12 for Node.js via Java](https://www.npmjs.com/package/@groupdocs/groupdocs.merger): OOXML compliance for Word output, and EMF and EMZ images.
 
@@ -106,7 +106,7 @@ dnx GroupDocs.Merger.Mcp --yes
 > "Merge invoice.pdf and terms.pdf into one file."
 > "Split report.docx into one file per page."
 
-📘 [MCP documentation](https://docs.groupdocs.com/merger/mcp/) · 📦 [NuGet](https://www.nuget.org/packages/GroupDocs.Merger.Mcp)
+🌐 [Product page](https://products.groupdocs.com/merger/mcp/) · 📘 [MCP documentation](https://docs.groupdocs.com/merger/mcp/) · 📦 [NuGet](https://www.nuget.org/packages/GroupDocs.Merger.Mcp) · [All GroupDocs MCP servers](https://docs.groupdocs.com/total/mcp/servers/)
 
 ### Business Use-Cases
 * **Document assembly & collation:** Merge multiple contracts, proposals, or reports into a single deliverable.
